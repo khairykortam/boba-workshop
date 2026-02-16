@@ -1,0 +1,69 @@
+body {
+  margin: 0px;
+  background-color: aqua;
+  animation-name: myAnimation;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+}
+.center-img{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@keyframes myAnimation {
+  from {background-color: aqua;}
+  to {background-color: yellow;}
+}
+
+ul.navbar {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #1ab9ce;
+}
+
+ul.navbar li {
+  float: left;
+}
+
+ul.navbar li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+ 
+  text-decoration: none;
+}
+
+ul.navbar li a:hover:not(.active) {
+  background-color: #111;
+}
+
+ul.navbar li a.active {
+  background-color: #04aa6d;
+  
+}
+
+ul.navbar li.right {
+  float: right;
+}
+
+a {
+  color: #007d2d;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
